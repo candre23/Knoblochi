@@ -124,8 +124,13 @@ npm run test:smoke
 
 The code and documentation included in this project is primarily vibeslop. The human writing this sentence in particular can 
 barely code and doesn't really understand how any of this works. It Works On My Machine and hasn't caused my genitals to explode, 
-but your mileage may vary. I make absolutely no guarantee as to the safety or security of the contents of this project. Use at 
-your own risk. Or don't.
+but your mileage may vary. 
+
+Knoblochi is intended for local LAN use only.  User accounts and credentials are for solely for convenience and this software is 
+not tested for or hardened against determined intrusion. Exposing Knoblochi to the open internet would be catastrophically stupid.  
+Don't do that.
+
+I make absolutely no guarantee as to the safety or security of the contents of this project. Use at your own risk. Or don't.
 
 ## License
 
