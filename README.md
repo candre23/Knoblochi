@@ -5,7 +5,7 @@
 <h1 align="center">Knoblochi</h1>
 
 <p align="center">
-  <strong>A local-first web app hub, process supervisor, multi-agent gateway, and MCP server built for agentic ("vibe-coded") software.</strong>
+  <strong>A local-first web app hub, process supervisor, multi-agent gateway, and MCP server built for agentic (vibeslop) software.</strong>
 </p>
 
 ---
@@ -62,6 +62,10 @@ flowchart LR
 - **Bidirectional Agent Integration (MCP Server):** Connect Antigravity, Claude Code, Cursor, or any MCP-compatible agent to Knoblochi so your coding agent can register apps, read logs, edit code, restart the app, and verify it booted cleanly—all you do is refresh the tab.
 - **Drop-In AI Drawer & App Specification:** Includes [`docs/KNOBLOCHI_APP_SPEC.md`](docs/KNOBLOCHI_APP_SPEC.md) (served live at `/_hub/spec.md` and via MCP) plus a zero-dependency `<knoblochi-agent-drawer>` web component for instant AI chat inside any managed app.
 
+<img width="1303" height="674" alt="knob1" src="https://github.com/user-attachments/assets/43ee6959-7713-4d49-9be1-f513ebb64d6c" />
+
+<img width="1054" height="724" alt="knob2" src="https://github.com/user-attachments/assets/d889e327-dda8-47ac-88a1-f23290523c7d" />
+
 ## Quick Start
 
 **Requires:** Node.js 22.13+ or 24+ (uses built-in `node:sqlite`, zero native compilation required).
@@ -116,6 +120,15 @@ Once connected, you can tell your agent things like:
 npm run test:smoke
 ```
 
+## AI \& Safety Disclaimer
+
+The code and documentation included in this project is primarily vibeslop. The human writing this sentence in particular can 
+barely code and doesn't really understand how any of this works. It Works On My Machine and hasn't caused my genitals to explode, 
+but your mileage may vary. I make absolutely no guarantee as to the safety or security of the contents of this project. Use at 
+your own risk. Or don't.
+
 ## License
 
-This project is released into the **public domain** under **The Unlicense**. See the `LICENSE` file in the repository for details.
+Knoblochi is released into the public domain under the [Unlicense](https://github.com/candre23/GenBrowser/blob/main/LICENSE).   
+
+Copyleft 2026 ★ No Rights Reserved
